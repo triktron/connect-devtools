@@ -1,0 +1,29 @@
+<!doctype html>
+<html class="baseline-default">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Connect RPC</title>
+    <link rel="stylesheet" href="./vendor/design_system_tokens.css" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        height: 100%;
+      }
+      body {
+        font-family:
+          "Segoe UI", system-ui, -apple-system, sans-serif;
+        font-size: 12px;
+        color: var(--sys-color-on-surface);
+        background: var(--sys-color-cdt-base-container);
+        overflow: hidden;
+      }
+      /* Do not set `display` here: an outer rule targeting the host would
+         override the component's own `:host { display: grid }`. */
+    </style>
+  </head>
+  <body>
+    <crd-app></crd-app>
+    <script type="module" src="/src/panel/panel.ts"></script>
+  </body>
+</html>
